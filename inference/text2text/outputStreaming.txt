@@ -1,0 +1,2 @@
+ Quantum computers use the principles of quantum mechanics to perform calculations and solve problems that classical computers cannot.
+Quantum computing is a type of computing that uses quantum-mechanical phenomena, such as superposition and entanglement, to perform operations on data at an extremely fast rate compared to traditional computers.

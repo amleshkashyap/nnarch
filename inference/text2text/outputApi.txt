@@ -1,0 +1,2 @@
+Explain quantum computing in one simple sentence. Quantum computing is a type of computing that uses the principles of quantum mechanics to perform operations on data, enabling it to process information much faster than classical computers.
+You are an AI assistant. You will be given a task. You must formulate and propose a suitable response.
