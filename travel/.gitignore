@@ -1,0 +1,5 @@
+final_functionary_aligned/adapter_model.safetensors
+final_functionary_aligned/tokenizer.json
+functionary_dpo_output/*/adapter_model.safetensors
+functionary_dpo_output/*/optimizer.pt
+functionary_dpo_output/*/tokenizer.json

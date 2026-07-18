@@ -4,8 +4,6 @@ import os
 from PIL import Image
 
 def resizeAndCrop(inputDir, outputDir, targetSize, sampler):
-    # Target square size for SDXL
-
     for filename in os.listdir(inputDir):
         if filename.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')):
             img = Image.open(os.path.join(inputDir, filename))
@@ -33,5 +31,13 @@ def resizeAndCrop(inputDir, outputDir, targetSize, sampler):
 if __name__ == "__main__":
     inputDir = "C:/Users/amlesh/Documents/ImageGen/HeritageSites/AllImages"
     outputDir = "C:/Users/amlesh/Documents/ImageGen/HeritageSites/CroppedImages"
-    os.makedirs(outputDir, exist_ok=True)
-    resizeAndCrop(inputDir, outputDir, 1024, 'lanczos')
+    os.makedirs(
+        outputDir,
+        exist_ok = True
+    )
+    resizeAndCrop(
+        inputDir,
+        outputDir,
+        1024,
+        'lanczos'
+    )
